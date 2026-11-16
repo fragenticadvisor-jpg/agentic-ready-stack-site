@@ -154,19 +154,19 @@ table.sum td.zero{color:var(--warn);}
 
 <section class="section-narrow" style="padding-bottom:1rem;" id="main">
   <p class="crumb"><a href="/">Home</a> / Agent Access Registry</p>
-  <p class="section-label">Registry · Updated 6 November 2026</p>
+  <p class="section-label">Registry · Updated 16 November 2026</p>
   <h1 style="max-width:none; font-size:1.5rem; font-weight:700;">Which commercial software can an AI agent actually act inside?</h1>
   <p class="section-intro">Not which vendors say "agentic", which ones publish an interface an external agent can authenticate against and use. Every row below was checked against the vendor's own documentation on the date shown, and links to the specific page the finding rests on. Where we found nothing, we say so rather than leaving it blank.</p>
   <div class="reg-stats">
-    <div class="reg-stat"><b>27<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>publish an official MCP server</span></div>
+    <div class="reg-stat"><b>29<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>publish an official MCP server</span></div>
     <div class="reg-stat"><b>34<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>document external agent write access</span></div>
     <div class="reg-stat"><b>1</b><span>category with zero agent interface</span></div>
   </div>
 </section>
 
 <section class="section-narrow" style="padding-top:1.5rem;padding-bottom:1.5rem;">
-  <p class="callout">As of 6 November 2026, Sales Compensation &amp; Incentive Management (Layer 5 of the <a href="https://agenticcommercialmodel.com/" target="_blank" rel="noopener" style="color:var(--gold);">Agentic Commercial Model</a>) remains the only category where no vendor ships an agent interface; the one vendor there advertising an MCP server as &ldquo;coming soon&rdquo; (CaptivateIQ) still has no technical documentation behind it, and its own FAQ now pushes the target to 2027. HR &amp; Payroll holds the three-vendor sweep it reached in October: Deel, Gusto and Rippling all publish a documented agent interface. CPQ&rsquo;s DealHub has now fully missed the deadline it set for itself: October has ended with developers.dealhub.io showing nothing new, and the only MCP package carrying DealHub&rsquo;s name belongs to an unaffiliated individual developer, not the vendor. Several vendors across these layers do expose REST APIs an agent can write through &mdash; PROS, previously at zero on every column, turns out to be one of them; none will sell you a documented agent interface for it. PROS's new Kairos platform (launched Oct 12, 2026) is the first PROS material to name MCP at all, but only to orchestrate its own first-party agents, not to expose a server outside agents can call. You build it yourself, or you don't have one.</p>
-  <table class="sum"><tr><td>GTM &amp; Sales Engagement</td><td class="dim">Layer 2</td><td class=""><b>3</b> / 3</td></tr><tr><td>Marketing Automation</td><td class="dim">Layer 2</td><td class=""><b>5</b> / 5</td></tr><tr><td>CRM &amp; Pipeline</td><td class="dim">Layer 9</td><td class=""><b>2</b> / 3</td></tr><tr><td>Sales Enablement &amp; Revenue Intelligence</td><td class="dim">Layer 4</td><td class=""><b>2</b> / 3</td></tr><tr><td>Customer Success &amp; Adoption</td><td class="dim">Layer 7</td><td class=""><b>3</b> / 5</td></tr><tr><td>Billing &amp; Usage Metering</td><td class="dim">Layer 6 + 8</td><td class=""><b>2</b> / 5</td></tr><tr><td>CPQ</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Pricing &amp; Packaging Strategy</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Sales Compensation &amp; Incentive Management</td><td class="dim">Layer 5</td><td class="zero"><b>0</b> / 4</td></tr><tr><td>Accounting</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>HR &amp; Payroll</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>Support &amp; Helpdesk</td><td class="dim">Customer Operations</td><td class=""><b>2</b> / 3</td></tr></table>
+  <p class="callout">As of 16 November 2026, Sales Compensation &amp; Incentive Management (Layer 5 of the <a href="https://agenticcommercialmodel.com/" target="_blank" rel="noopener" style="color:var(--gold);">Agentic Commercial Model</a>) remains the only category where no vendor ships an official agent interface, though it is no longer silent: CaptivateIQ's &ldquo;Coming Soon&rdquo; MCP Server (still pushed to 2027 per its own FAQ) now has company. Everstage's platform page claims its Eva assistant already runs &ldquo;through the Everstage MCP server,&rdquo; present tense, with no auth method, scopes or tool schema published anywhere on the site. Zero documented, two advertised. Billing &amp; Usage Metering moved further than any category this cycle: Orb ships a fully documented MCP server (100+ tools, API key auth with per area scopes, real write operations including cancel_subscription and void_invoice) that we'd missed in our original Aug 21 audit, and DigitalRoute adds a more modest one of its own (OAuth, a named &ldquo;stream management&rdquo; scope, drafts gated behind required human approval, though its full tool list sits behind a gated wiki page we couldn't read) &mdash; lifting the category from two official MCP servers to four out of five. CPQ's Qwilr joins the claimed-undocumented column too: a first party Qwilr MCP has existed since late September, replacing the third party wrappers we'd previously counted there, but it still ships with no authentication, scopes or schema of its own. DealHub's CPQ deadline remains missed, with nothing new published since. The pattern holds across all four: more vendors now say they have one without saying how it works.</p>
+  <table class="sum"><tr><td>GTM &amp; Sales Engagement</td><td class="dim">Layer 2</td><td class=""><b>3</b> / 3</td></tr><tr><td>Marketing Automation</td><td class="dim">Layer 2</td><td class=""><b>5</b> / 5</td></tr><tr><td>CRM &amp; Pipeline</td><td class="dim">Layer 9</td><td class=""><b>2</b> / 3</td></tr><tr><td>Sales Enablement &amp; Revenue Intelligence</td><td class="dim">Layer 4</td><td class=""><b>2</b> / 3</td></tr><tr><td>Customer Success &amp; Adoption</td><td class="dim">Layer 7</td><td class=""><b>3</b> / 5</td></tr><tr><td>Billing &amp; Usage Metering</td><td class="dim">Layer 6 + 8</td><td class=""><b>4</b> / 5</td></tr><tr><td>CPQ</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Pricing &amp; Packaging Strategy</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Sales Compensation &amp; Incentive Management</td><td class="dim">Layer 5</td><td class="zero"><b>0</b> / 4</td></tr><tr><td>Accounting</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>HR &amp; Payroll</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>Support &amp; Helpdesk</td><td class="dim">Customer Operations</td><td class=""><b>2</b> / 3</td></tr></table>
 </section>
 
 <section class="section" style="padding-top:0;">
@@ -192,15 +192,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Aug 21, 2026</td>
 <td class="note">Three first party MCP servers (Knowledge Base, Data Lookup, Onboarding) plus configurable custom servers with per tool input constraints; Onboarding server writes to test/sandbox sites.</td>
 </tr>
-<tr data-cat="billing-metering" data-mcp="none_found">
+<tr data-cat="billing-metering" data-mcp="official">
 <th scope="row"><a href="/categories/billing-metering.html#digitalroute">DigitalRoute</a></th>
 <td class="nowrap dim">L6 + 8 · Billing &amp; Usage Metering</td>
-<td><span class="pill dim">None found</span></td>
+<td><span class="pill ok">Official</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td class="nowrap"><a href="https://infozone.atlassian.net/wiki/spaces/DAZ/pages/846102529/Accessing+the+UsageCloud+CE+APIs" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Usage Engine Cloud REST APIs with OAuth 2.0 client credentials and explicit write scopes (create:meter_types, create:meters); no MCP server found.</td>
+<td class="nowrap"><a href="https://www.digitalroute.com/usagecloud-mcp-server/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Nov 16, 2026</td>
+<td class="note">DigitalRoute now publishes a first party UsageCloud MCP Server: OAuth against an allow listed callback URL, a one time access key enrollment, and an admin granted &quot;stream management&quot; scope. Documented actions explain and review streams, recommend fixes and draft new streams from a description; nothing is built without a human reviewing and approving it first. The page's own &quot;View the Docs&quot; link points to a gated InfoZone wiki page we couldn't read, so the full tool list stays unverified. Agent write access via the separate Usage Engine Cloud REST API (create:meter_types, create:meters) is unchanged.</td>
 </tr>
 <tr data-cat="billing-metering" data-mcp="official">
 <th scope="row"><a href="/categories/billing-metering.html#metronome">Metronome</a></th>
@@ -212,15 +212,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Aug 21, 2026</td>
 <td class="note">First party MCP server (@metronome/mcp) in the official Node SDK, bearer token auth, exposes writes incl. contracts.create and usage.ingest.</td>
 </tr>
-<tr data-cat="billing-metering" data-mcp="none_found">
+<tr data-cat="billing-metering" data-mcp="official">
 <th scope="row"><a href="/categories/billing-metering.html#orb">Orb</a></th>
 <td class="nowrap dim">L6 + 8 · Billing &amp; Usage Metering</td>
-<td><span class="pill dim">None found</span></td>
+<td><span class="pill ok">Official</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td class="nowrap"><a href="https://docs.withorb.com/api-reference/alert/create-customer-alert-by-external-id" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Public REST API with API key auth and write endpoints (event ingestion, customer and alert creation); no vendor published MCP server found in docs, GitHub, npm or MCP directories.</td>
+<td class="nowrap"><a href="https://docs.withorb.com/api-reference/mcp-server" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Nov 16, 2026</td>
+<td class="note">Correction: Orb now publishes a first party, hosted MCP server (mcp.withorb.com, Streamable HTTP) we'd missed in our Aug 21 check. Authenticates with an Orb API key as a bearer token (OAuth &quot;coming soon,&quot; not yet live) and inherits that key's per area read/write/none scopes. Exposes 100+ tools mapped to Orb's own API, including real write operations (create_metric, update_invoice, void_invoice, cancel_subscription, archive_item, delete_alert); event ingestion, amendment and deprecation are explicitly excluded from the tool set.</td>
 </tr>
 <tr data-cat="billing-metering" data-mcp="none_found">
 <th scope="row"><a href="/categories/billing-metering.html#m3ter">m3ter</a></th>
@@ -252,15 +252,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Aug 21, 2026</td>
 <td class="note">First party hosted MCP server (mcp.pandadoc.com, EU variant) using OAuth consent; agents read, create and update documents and templates, scoped to the authenticated user's regional account.</td>
 </tr>
-<tr data-cat="cpq" data-mcp="third_party_only">
+<tr data-cat="cpq" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/cpq.html#qwilr">Qwilr</a></th>
 <td class="nowrap dim">L3 · CPQ</td>
-<td><span class="pill dim">Third party only</span></td>
+<td><span class="pill warn">Claimed, undocumented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td class="nowrap"><a href="https://docs.qwilr.com/api-reference/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">REST API with bearer/JWT auth and write endpoints for Pages, taxes and webhooks; no first party MCP server: only third party wrappers such as Zapier MCP.</td>
+<td class="nowrap"><a href="https://qwilr.com/product/qwilr-mcp/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Nov 16, 2026</td>
+<td class="note">Qwilr now ships a first party Qwilr MCP (live since a Sep 25, 2026 changelog entry, added to the Claude and ChatGPT directories Nov 3), replacing the third party wrappers we'd previously counted. Its own product page describes write capable actions in plain English &mdash; drafting proposals from a prompt or a CRM record, archiving pages, scheduled Slack check ins &mdash; but publishes no authentication method, scopes or tool schema, and links only to Qwilr's general API docs rather than anything MCP specific.</td>
 </tr>
 <tr data-cat="crm" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/crm.html#ahoy">Ahoy</a></th>
@@ -462,15 +462,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Oct 29, 2026</td>
 <td class="note">New &ldquo;AI Agents&rdquo; page advertises a CaptivateIQ MCP Server for governed access to compensation and planning data, labelled &ldquo;Coming Soon&rdquo; with no auth method, scopes or tool schema; the first party developer site (token auth, Data Worksheet batch update, bulk import writes) is unchanged and still has no MCP content. The page's own FAQ now states the MCP Server is "expected to be brought to general availability in 2027," pushing the target well past the "Coming Soon" framing we first flagged.</td>
 </tr>
-<tr data-cat="sales-compensation" data-mcp="none_found">
+<tr data-cat="sales-compensation" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/sales-compensation.html#everstage">Everstage</a></th>
 <td class="nowrap dim">L5 · Sales Compensation &amp; Incentive Management</td>
+<td><span class="pill warn">Claimed, undocumented</span></td>
 <td><span class="pill dim">None found</span></td>
 <td><span class="pill dim">None found</span></td>
-<td><span class="pill dim">None found</span></td>
-<td class="nowrap"><a href="https://www.businesswire.com/news/home/20250807870121/en/Everstage-Launches-Agent-Core-The-Agentic-Intelligence-Layer-Unifying-Sales-Performance-Management" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Agent Core describes internal multi agent orchestration with no mention of MCP, external APIs or a developer portal; no public API reference found.</td>
+<td class="nowrap"><a href="https://www.everstage.com/platform" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Nov 16, 2026</td>
+<td class="note">Everstage's own platform page now states its Eva assistant works &quot;wherever you do: the Everstage web and mobile app, plus Claude, ChatGPT, and Microsoft Copilot through the Everstage MCP server&quot; &mdash; the first MCP claim we've found from Everstage, present tense rather than roadmap framing. No authentication method, scopes or tool schema are published anywhere on the site, and the only related developer reference is a general mention of &quot;flexible APIs&quot; elsewhere in the integrations section. External API and agent write access remain undocumented.</td>
 </tr>
 <tr data-cat="sales-compensation" data-mcp="none_found">
 <th scope="row"><a href="/categories/sales-compensation.html#quotapath">QuotaPath</a></th>
