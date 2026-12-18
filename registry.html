@@ -154,18 +154,18 @@ table.sum td.zero{color:var(--warn);}
 
 <section class="section-narrow" style="padding-bottom:1rem;" id="main">
   <p class="crumb"><a href="/">Home</a> / Agent Access Registry</p>
-  <p class="section-label">Registry · Updated 16 November 2026</p>
+  <p class="section-label">Registry · Updated 18 December 2026</p>
   <h1 style="max-width:none; font-size:1.5rem; font-weight:700;">Which commercial software can an AI agent actually act inside?</h1>
   <p class="section-intro">Not which vendors say "agentic", which ones publish an interface an external agent can authenticate against and use. Every row below was checked against the vendor's own documentation on the date shown, and links to the specific page the finding rests on. Where we found nothing, we say so rather than leaving it blank.</p>
   <div class="reg-stats">
     <div class="reg-stat"><b>29<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>publish an official MCP server</span></div>
-    <div class="reg-stat"><b>34<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>document external agent write access</span></div>
+    <div class="reg-stat"><b>35<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>document external agent write access</span></div>
     <div class="reg-stat"><b>1</b><span>category with zero agent interface</span></div>
   </div>
 </section>
 
 <section class="section-narrow" style="padding-top:1.5rem;padding-bottom:1.5rem;">
-  <p class="callout">As of 16 November 2026, Sales Compensation &amp; Incentive Management (Layer 5 of the <a href="https://agenticcommercialmodel.com/" target="_blank" rel="noopener" style="color:var(--gold);">Agentic Commercial Model</a>) remains the only category where no vendor ships an official agent interface, though it is no longer silent: CaptivateIQ's &ldquo;Coming Soon&rdquo; MCP Server (still pushed to 2027 per its own FAQ) now has company. Everstage's platform page claims its Eva assistant already runs &ldquo;through the Everstage MCP server,&rdquo; present tense, with no auth method, scopes or tool schema published anywhere on the site. Zero documented, two advertised. Billing &amp; Usage Metering moved further than any category this cycle: Orb ships a fully documented MCP server (100+ tools, API key auth with per area scopes, real write operations including cancel_subscription and void_invoice) that we'd missed in our original Aug 21 audit, and DigitalRoute adds a more modest one of its own (OAuth, a named &ldquo;stream management&rdquo; scope, drafts gated behind required human approval, though its full tool list sits behind a gated wiki page we couldn't read) &mdash; lifting the category from two official MCP servers to four out of five. CPQ's Qwilr joins the claimed-undocumented column too: a first party Qwilr MCP has existed since late September, replacing the third party wrappers we'd previously counted there, but it still ships with no authentication, scopes or schema of its own. DealHub's CPQ deadline remains missed, with nothing new published since. The pattern holds across all four: more vendors now say they have one without saying how it works.</p>
+  <p class="callout">As of 18 December 2026, Sales Compensation &amp; Incentive Management (Layer 5 of the <a href="https://agenticcommercialmodel.com/" target="_blank" rel="noopener" style="color:var(--gold);">Agentic Commercial Model</a>) remains the only category where no vendor ships an official agent interface, and it now has three of its four vendors publicly promising one rather than two: alongside CaptivateIQ's &ldquo;Coming Soon&rdquo; MCP Server (pushed to 2027 per its own FAQ) and Everstage's present-tense, undocumented claim, Spiff's own parent Salesforce committed on Dec 16, 2026 to &ldquo;release its own MCP&rdquo; in early 2027 &mdash; zero documented, three advertised. Gong's write-access grade moves from Read only to Documented: its MCP server reference page, updated Dec 14, 2026, still calls itself read-only in its own meta description, but now documents a run_agent tool whose own description says it &ldquo;can create or update data in Gong or the CRM.&rdquo; Three more rows re-date without a grade change. Outreach's own support docs turn out to already list five record-update tools nine days before a Nov 18 press release described edit access as new. DigitalRoute's main product page now markets the whole platform as agentic, with three named agents, while its dedicated MCP reference page is unchanged and still gated. QuickBooks Online picks up a second, more widely reachable write-capable interface: Intuit's Claude marketplace plugin went generally available Dec 8, 2026, distinct from the GitHub MCP server already credited here. The pattern across all five: vendors' own marketing keeps moving faster than the documentation underneath it, in both directions &mdash; sometimes overstating what's built, sometimes (as with Gong and Outreach) understating what's already shipped.</p>
   <table class="sum"><tr><td>GTM &amp; Sales Engagement</td><td class="dim">Layer 2</td><td class=""><b>3</b> / 3</td></tr><tr><td>Marketing Automation</td><td class="dim">Layer 2</td><td class=""><b>5</b> / 5</td></tr><tr><td>CRM &amp; Pipeline</td><td class="dim">Layer 9</td><td class=""><b>2</b> / 3</td></tr><tr><td>Sales Enablement &amp; Revenue Intelligence</td><td class="dim">Layer 4</td><td class=""><b>2</b> / 3</td></tr><tr><td>Customer Success &amp; Adoption</td><td class="dim">Layer 7</td><td class=""><b>3</b> / 5</td></tr><tr><td>Billing &amp; Usage Metering</td><td class="dim">Layer 6 + 8</td><td class=""><b>4</b> / 5</td></tr><tr><td>CPQ</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Pricing &amp; Packaging Strategy</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Sales Compensation &amp; Incentive Management</td><td class="dim">Layer 5</td><td class="zero"><b>0</b> / 4</td></tr><tr><td>Accounting</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>HR &amp; Payroll</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>Support &amp; Helpdesk</td><td class="dim">Customer Operations</td><td class=""><b>2</b> / 3</td></tr></table>
 </section>
 
@@ -199,8 +199,8 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td class="nowrap"><a href="https://www.digitalroute.com/usagecloud-mcp-server/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Nov 16, 2026</td>
-<td class="note">DigitalRoute now publishes a first party UsageCloud MCP Server: OAuth against an allow listed callback URL, a one time access key enrollment, and an admin granted &quot;stream management&quot; scope. Documented actions explain and review streams, recommend fixes and draft new streams from a description; nothing is built without a human reviewing and approving it first. The page's own &quot;View the Docs&quot; link points to a gated InfoZone wiki page we couldn't read, so the full tool list stays unverified. Agent write access via the separate Usage Engine Cloud REST API (create:meter_types, create:meters) is unchanged.</td>
+<td class="nowrap dim">Dec 18, 2026</td>
+<td class="note">DigitalRoute's main UsageCloud product page (modified Dec 8, 2026) now frames the whole platform as agentic: &quot;anything a user can do in the interface, an agent can do through MCP,&quot; built around three named agents (SmartPricer, ImplementationPilot, MarginGuard), permissions &quot;set per agent, AI tool and environment,&quot; and audit logs recording whether a person or an agent acted; it names Claude, ChatGPT and GitHub Copilot as supported clients. The dedicated UsageCloud MCP Server reference page (modified Nov 6, 2026, unchanged since our last check) names none of these agents and still documents the same OAuth-against-an-allow-listed-callback-URL auth, the same single admin-granted &quot;stream management&quot; scope, and the same gated InfoZone wiki link in place of a public tool list. Agent write access via the separate Usage Engine Cloud REST API (create:meter_types, create:meters) is unchanged.</td>
 </tr>
 <tr data-cat="billing-metering" data-mcp="official">
 <th scope="row"><a href="/categories/billing-metering.html#metronome">Metronome</a></th>
@@ -368,9 +368,9 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Official</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td class="nowrap"><a href="https://support.outreach.io/support/solutions/articles/159000425158-outreach-mcp-server-overview" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Contrary to the earlier finding, Outreach now publishes a first party MCP server at api.outreach.io/mcp (OAuth 2.1, August 2026 release, Amplify add on) with read, create and delete tools but deliberately no update/edit tools, governed by the user's existing profile permissions.</td>
+<td class="nowrap"><a href="https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Dec 18, 2026</td>
+<td class="note">Correction: Outreach's own MCP Server support article (modified Nov 9, 2026) already documents write capable tools beyond create and delete &mdash; sequence_update, task_update, account_update, prospect_update and opportunity_update &mdash; directly contradicting the same article's own FAQ, which answers &quot;No&quot; to whether records can be edited and says the product ships with &quot;read-only, create and delete tools.&quot; A Nov 18, 2026 newsroom release then announced an expanded &quot;Connector Suite for MCP&quot; whose &quot;new MCP tools add edits to existing records, Kaia coaching cards, sequence creation, and tasks&quot; &mdash; describing update access as new capability the support article had already listed nine days earlier. No Kaia-coaching-card-creation tool is documented. Access requires a licensed seat plus the Amplify add-on and follows the user's existing role and profile permissions; client-credentials auth is unsupported.</td>
 </tr>
 <tr data-cat="marketing-automation" data-mcp="official">
 <th scope="row"><a href="/categories/marketing-automation.html#activecampaign">ActiveCampaign</a></th>
@@ -489,8 +489,8 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td class="nowrap"><a href="https://developer.salesforce.com/docs/sales/spiff/overview" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Dedicated Spiff developer site documents creating, updating and deleting commission objects, but no Spiff specific MCP server or Agentforce action for commission operations: Salesforce MCP support is platform level and does not name Spiff/ICM.</td>
+<td class="nowrap dim">Dec 18, 2026</td>
+<td class="note">Dedicated Spiff developer site documents creating, updating and deleting commission objects, but no Spiff specific MCP server or Agentforce action for commission operations: Salesforce MCP support is platform level and does not name Spiff/ICM. A Dec 16, 2026 Salesforce blog post states &quot;Coming in early 2027, Spiff will release its own MCP (Model Context Protocol)&quot; and that &quot;Agentforce brings conversational compensation intelligence natively into Salesforce Spiff&quot; starting early 2027 &mdash; the first Spiff specific MCP commitment we've found, carrying Salesforce's standard disclaimer that referenced features &quot;may include references to services or features that are still in development and are unreleased.&quot;</td>
 </tr>
 <tr data-cat="sales-enablement" data-mcp="official">
 <th scope="row"><a href="/categories/sales-enablement.html#clari">Clari</a></th>
@@ -507,10 +507,10 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">L4 · Sales Enablement &amp; Revenue Intelligence</td>
 <td><span class="pill ok">Official</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td><span class="pill mid">Read only</span></td>
+<td><span class="pill ok">Documented</span></td>
 <td class="nowrap"><a href="https://help.gong.io/docs/about-gong-mcp-server" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">First party Gong MCP server documented in the help centre, described only in query/read terms with no documented write actions; the separate REST API does document scoped writes such as call and CRM data upload.</td>
+<td class="nowrap dim">Dec 18, 2026</td>
+<td class="note">Correction: Gong's own MCP server reference page, updated Dec 14, 2026, still calls itself &quot;the read-only Gong MCP server&quot; in its meta description, but it documents a run_agent tool whose own description states that running a Gong agent through it &quot;can create or update data in Gong or the CRM.&quot; Every other listed tool (search_conversations, get_transcript, research_conversations, get_session_context, search_crm_entities, search_person_entities) remains read only by design. The separate REST API's own scoped writes (call and CRM data upload) are unchanged.</td>
 </tr>
 <tr data-cat="sales-enablement" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/sales-enablement.html#highspot">Highspot</a></th>
@@ -529,8 +529,8 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td class="nowrap"><a href="https://github.com/intuit/quickbooks-online-mcp-server" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Sep 24, 2026</td>
-<td class="note">Intuit publishes an official MCP server under its own GitHub org: 144+ tools across 29 entity types with full create, read, update and delete access individually toggleable via environment flags, plus 11 financial reports. Lives on GitHub rather than Intuit's primary developer documentation portal; Intuit's own developer forum has an unanswered thread asking whether it exists.</td>
+<td class="nowrap dim">Dec 18, 2026</td>
+<td class="note">Intuit publishes an official MCP server under its own GitHub org: 144+ tools across 29 entity types with full create, read, update and delete access individually toggleable via environment flags, plus 11 financial reports. Lives on GitHub rather than Intuit's primary developer documentation portal; Intuit's own developer forum has an unanswered thread asking whether it exists. Dec 8, 2026: a separate &quot;Intuit QuickBooks&quot; plugin for Claude went generally available in Claude's own Plugins marketplace (all plans, US, web and desktop), alongside a new Intuit Accountant Suite plugin in beta. Claude's changelog documents real write access &mdash; categorizing transactions, matching invoices and bills, reconciling accounts, pulling reports &mdash; with a user-set choice to ask before each change or act within pre-approved bounds. It isn't stated whether this plugin shares a backend with the GitHub MCP server above or runs independently.</td>
 </tr>
 <tr data-cat="accounting" data-mcp="official">
 <th scope="row"><a href="/categories/accounting.html#xero">Xero</a></th>
