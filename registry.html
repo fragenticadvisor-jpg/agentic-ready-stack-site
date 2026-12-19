@@ -154,19 +154,19 @@ table.sum td.zero{color:var(--warn);}
 
 <section class="section-narrow" style="padding-bottom:1rem;" id="main">
   <p class="crumb"><a href="/">Home</a> / Agent Access Registry</p>
-  <p class="section-label">Registry · Updated 18 December 2026</p>
+  <p class="section-label">Registry · Updated 19 December 2026</p>
   <h1 style="max-width:none; font-size:1.5rem; font-weight:700;">Which commercial software can an AI agent actually act inside?</h1>
   <p class="section-intro">Not which vendors say "agentic", which ones publish an interface an external agent can authenticate against and use. Every row below was checked against the vendor's own documentation on the date shown, and links to the specific page the finding rests on. Where we found nothing, we say so rather than leaving it blank.</p>
   <div class="reg-stats">
-    <div class="reg-stat"><b>29<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>publish an official MCP server</span></div>
-    <div class="reg-stat"><b>35<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>document external agent write access</span></div>
+    <div class="reg-stat"><b>30<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>publish an official MCP server</span></div>
+    <div class="reg-stat"><b>36<span style="font-size:1rem;color:var(--mist);"> / 43</span></b><span>document external agent write access</span></div>
     <div class="reg-stat"><b>1</b><span>category with zero agent interface</span></div>
   </div>
 </section>
 
 <section class="section-narrow" style="padding-top:1.5rem;padding-bottom:1.5rem;">
-  <p class="callout">As of 18 December 2026, Sales Compensation &amp; Incentive Management (Layer 5 of the <a href="https://agenticcommercialmodel.com/" target="_blank" rel="noopener" style="color:var(--gold);">Agentic Commercial Model</a>) remains the only category where no vendor ships an official agent interface, and it now has three of its four vendors publicly promising one rather than two: alongside CaptivateIQ's &ldquo;Coming Soon&rdquo; MCP Server (pushed to 2027 per its own FAQ) and Everstage's present-tense, undocumented claim, Spiff's own parent Salesforce committed on Dec 16, 2026 to &ldquo;release its own MCP&rdquo; in early 2027 &mdash; zero documented, three advertised. Gong's write-access grade moves from Read only to Documented: its MCP server reference page, updated Dec 14, 2026, still calls itself read-only in its own meta description, but now documents a run_agent tool whose own description says it &ldquo;can create or update data in Gong or the CRM.&rdquo; Three more rows re-date without a grade change. Outreach's own support docs turn out to already list five record-update tools nine days before a Nov 18 press release described edit access as new. DigitalRoute's main product page now markets the whole platform as agentic, with three named agents, while its dedicated MCP reference page is unchanged and still gated. QuickBooks Online picks up a second, more widely reachable write-capable interface: Intuit's Claude marketplace plugin went generally available Dec 8, 2026, distinct from the GitHub MCP server already credited here. The pattern across all five: vendors' own marketing keeps moving faster than the documentation underneath it, in both directions &mdash; sometimes overstating what's built, sometimes (as with Gong and Outreach) understating what's already shipped.</p>
-  <table class="sum"><tr><td>GTM &amp; Sales Engagement</td><td class="dim">Layer 2</td><td class=""><b>3</b> / 3</td></tr><tr><td>Marketing Automation</td><td class="dim">Layer 2</td><td class=""><b>5</b> / 5</td></tr><tr><td>CRM &amp; Pipeline</td><td class="dim">Layer 9</td><td class=""><b>2</b> / 3</td></tr><tr><td>Sales Enablement &amp; Revenue Intelligence</td><td class="dim">Layer 4</td><td class=""><b>2</b> / 3</td></tr><tr><td>Customer Success &amp; Adoption</td><td class="dim">Layer 7</td><td class=""><b>3</b> / 5</td></tr><tr><td>Billing &amp; Usage Metering</td><td class="dim">Layer 6 + 8</td><td class=""><b>4</b> / 5</td></tr><tr><td>CPQ</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Pricing &amp; Packaging Strategy</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Sales Compensation &amp; Incentive Management</td><td class="dim">Layer 5</td><td class="zero"><b>0</b> / 4</td></tr><tr><td>Accounting</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>HR &amp; Payroll</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>Support &amp; Helpdesk</td><td class="dim">Customer Operations</td><td class=""><b>2</b> / 3</td></tr></table>
+  <p class="callout">As of 19 December 2026, two rows change grade and two re-date without one. Zendesk clears Support &amp; Helpdesk's last claimed-undocumented MCP row: its new Zendesk Bridge, launched Nov 10, 2026, documents OAuth 2.1 authentication, a 400-plus tool catalog and a machine-readable agent-card endpoint for agent-to-agent workflows, moving both its MCP server grade (to Official) and its agent write access grade (to Documented) even though the product remains gated behind an enrollment-only early access program. QuotaPath moves the other direction: its own homepage now names a &ldquo;QuotaPath MCP&rdquo; with specific write claims (building or changing plans, quotas and rates) and named LLM clients, but no auth method, scope or tool schema is reachable behind it, so its MCP grade moves from None found to Claimed, undocumented rather than Official. PROS's note is corrected to reflect that the APIs this row has credited to it since Aug 21, 2026 have belonged to Conga since a Feb 2, 2026 acquisition that explicitly excluded PROS Travel, where Kairos lives; no grade changes, because the endpoints themselves are unchanged. Zilliant's note adds its Dec 3, 2026 acquisition by Fullcast, whose own FAQ promises continuity for existing products without mentioning the MCP server specifically.</p>
+  <table class="sum"><tr><td>GTM &amp; Sales Engagement</td><td class="dim">Layer 2</td><td class=""><b>3</b> / 3</td></tr><tr><td>Marketing Automation</td><td class="dim">Layer 2</td><td class=""><b>5</b> / 5</td></tr><tr><td>CRM &amp; Pipeline</td><td class="dim">Layer 9</td><td class=""><b>2</b> / 3</td></tr><tr><td>Sales Enablement &amp; Revenue Intelligence</td><td class="dim">Layer 4</td><td class=""><b>2</b> / 3</td></tr><tr><td>Customer Success &amp; Adoption</td><td class="dim">Layer 7</td><td class=""><b>3</b> / 5</td></tr><tr><td>Billing &amp; Usage Metering</td><td class="dim">Layer 6 + 8</td><td class=""><b>4</b> / 5</td></tr><tr><td>CPQ</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Pricing &amp; Packaging Strategy</td><td class="dim">Layer 3</td><td class=""><b>1</b> / 3</td></tr><tr><td>Sales Compensation &amp; Incentive Management</td><td class="dim">Layer 5</td><td class="zero"><b>0</b> / 4</td></tr><tr><td>Accounting</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>HR &amp; Payroll</td><td class="dim">Finance &amp; Operations</td><td class=""><b>3</b> / 3</td></tr><tr><td>Support &amp; Helpdesk</td><td class="dim">Customer Operations</td><td class=""><b>3</b> / 3</td></tr></table>
 </section>
 
 <section class="section" style="padding-top:0;">
@@ -429,8 +429,8 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td class="nowrap"><a href="https://buildwith.pros.com/redoc-ecommerce.html" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Nov 3, 2026</td>
-<td class="note">Correction from Aug 21: connect.pros.com's login wall wasn't the whole story. buildwith.pros.com and marketplace.pros.com publish, with no login required, a developer reference covering Quote, Price, Configurator, Catalog, eCommerce and Transportation &amp; Logistics APIs. The eCommerce Quote API's Redoc reference documents token based auth (30 day token from the QuoteX Public API) and real write endpoints: set field/cell value, delete lines, change quote status, add a row. PROS divested its B2B CPQ/pricing line to Conga (closed Feb 2026) and now positions as an airline retailing vendor. Its Oct 12, 2026 PROS Kairos launch is the first PROS material naming MCP at all: the press release describes an internal &quot;Agent Orchestrator&quot; coordinating PROS's own six first-party agents &quot;through open-source Model Context Protocol (MCP) connections,&quot; but the product's &quot;Developers&quot; link leads only to the AirModules partner marketing page, with no auth method, scopes or tool schema for anything external. Still no MCP server or any agent-facing framing an outside agent could use.</td>
+<td class="nowrap dim">Dec 19, 2026</td>
+<td class="note">Correction: the Quote, Price, Configurator, Catalog and eCommerce APIs this row has credited to PROS since Aug 21, 2026 (via buildwith.pros.com / marketplace.pros.com, both still PROS branded) belong to a business PROS Holdings no longer owns. Conga's own Feb 2, 2026 release states it "completed the acquisition of the B2B business of PROS Holdings, Inc." from Thoma Bravo-affiliated funds, and explicitly excludes PROS Travel &mdash; "The PROS Travel business is not included in this transaction" &mdash; which remains standalone under Thoma Bravo. PROS Travel is where Kairos and the "Agent Orchestrator" we noted Nov 3 actually live. The developer domains haven't been rebranded, but PROS's own B2B blog content has already moved: pros.com/b2b/learn/platform-releases/... and pros.com/b2b/learn/blog/... both now redirect to conga.com. The eCommerce Quote API's Redoc reference still documents token based auth (30 day token from the QuoteX Public API) and real write endpoints: set field/cell value, delete lines, change quote status, add a row &mdash; now effectively Conga's interface, not PROS's. Still no MCP server or agent-facing framing an outside agent could use, on either the Conga-owned APIs or PROS's own Kairos/Travel business.</td>
 </tr>
 <tr data-cat="pricing-strategy" data-mcp="none_found">
 <th scope="row"><a href="/categories/pricing-strategy.html#vendavo">Vendavo</a></th>
@@ -449,8 +449,8 @@ table.sum td.zero{color:var(--warn);}
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill mid">Read only</span></td>
 <td class="nowrap"><a href="https://docs.zilliant.com/docs/about-zilliant-mcp-server" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Sep 14, 2026</td>
-<td class="note">Delivering on the Q1 2026 press release, Zilliant now publishes live MCP developer docs: OAuth with Salesforce as identity provider, tenant isolated access, read only querying of pricing data, logged and auditable interactions. No write/mutation capability is documented.</td>
+<td class="nowrap dim">Dec 19, 2026</td>
+<td class="note">Delivering on the Q1 2026 press release, Zilliant publishes live MCP developer docs: OAuth with Salesforce as identity provider, tenant isolated access, read only querying of pricing data, logged and auditable interactions. No write/mutation capability is documented. New: Fullcast announced it has acquired Zilliant (page last modified Dec 3, 2026), calling it "Fullcast's largest acquisition to date" and folding Zilliant's price optimization, price management and CPQ software into a planned AI-native revenue platform; its own FAQ states "Zilliant products remain available and supported by the existing Zilliant team" with "no changes to existing contracts or account teams." Neither the announcement nor its FAQ mentions the MCP server, its auth model, or any API.</td>
 </tr>
 <tr data-cat="sales-compensation" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/sales-compensation.html#captivateiq">CaptivateIQ</a></th>
@@ -472,15 +472,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Nov 16, 2026</td>
 <td class="note">Everstage's own platform page now states its Eva assistant works &quot;wherever you do: the Everstage web and mobile app, plus Claude, ChatGPT, and Microsoft Copilot through the Everstage MCP server&quot; &mdash; the first MCP claim we've found from Everstage, present tense rather than roadmap framing. No authentication method, scopes or tool schema are published anywhere on the site, and the only related developer reference is a general mention of &quot;flexible APIs&quot; elsewhere in the integrations section. External API and agent write access remain undocumented.</td>
 </tr>
-<tr data-cat="sales-compensation" data-mcp="none_found">
+<tr data-cat="sales-compensation" data-mcp="vendor_claimed">
 <th scope="row"><a href="/categories/sales-compensation.html#quotapath">QuotaPath</a></th>
 <td class="nowrap dim">L5 · Sales Compensation &amp; Incentive Management</td>
-<td><span class="pill dim">None found</span></td>
+<td><span class="pill warn">Claimed, undocumented</span></td>
 <td><span class="pill ok">Documented</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td class="nowrap"><a href="https://api.quotapath.com/docs/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Aug 21, 2026</td>
-<td class="note">Public REST API covering deals, commissions, paths, teams and users with POST/PUT/PATCH/DELETE writes under workspace API tokens; no first party MCP server anywhere in QuotaPath docs.</td>
+<td class="nowrap"><a href="https://www.quotapath.com/" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Dec 19, 2026</td>
+<td class="note">Correction: QuotaPath's own homepage now names a live "QuotaPath MCP" in several places &mdash; "Build or change plans, quotas, and rates from Claude, ChatGPT, or any LLM using the QuotaPath MCP" &mdash; and diagrams Claude, ChatGPT, Copilot and Gemini as supported clients. No auth method, scope or tool schema is linked or reachable from that page; the one URL path that would plausibly host it, api.quotapath.com/docs/mcp, is blocked to us by the vendor's own robots.txt, and the public REST API docs below make no mention of MCP. Public REST API covering deals, commissions, paths, teams and users with POST/PUT/PATCH/DELETE writes under workspace API tokens is unchanged.</td>
 </tr>
 <tr data-cat="sales-compensation" data-mcp="none_found">
 <th scope="row"><a href="/categories/sales-compensation.html#spiff">Spiff (Salesforce)</a></th>
@@ -602,15 +602,15 @@ table.sum td.zero{color:var(--warn);}
 <td class="nowrap dim">Sep 24, 2026</td>
 <td class="note">First party MCP server backed by a real setup guide for connecting Claude, ChatGPT or Cursor to search conversations and pull reports, scoped to each teammate's own login. Capability is read only today; Help Scout's own announcement says drafting replies and adding internal notes are planned but not yet released.</td>
 </tr>
-<tr data-cat="support-helpdesk" data-mcp="vendor_claimed">
+<tr data-cat="support-helpdesk" data-mcp="official">
 <th scope="row"><a href="/categories/support-helpdesk.html#zendesk">Zendesk</a></th>
 <td class="nowrap dim">Customer Operations · Support &amp; Helpdesk</td>
-<td><span class="pill warn">Claimed, undocumented</span></td>
+<td><span class="pill ok">Official</span></td>
 <td><span class="pill ok">Documented</span></td>
-<td><span class="pill warn">Unclear</span></td>
-<td class="nowrap"><a href="https://support.zendesk.com/hc/en-us/articles/10497779528730-Connecting-to-MCP-servers-and-using-MCP-tools-in-action-flows" target="_blank" rel="noopener nofollow">Source ↗</a></td>
-<td class="nowrap dim">Sep 24, 2026</td>
-<td class="note">Zendesk's own docs describe it primarily as an MCP client connecting out to third party servers; one unsupported line claims it "can also act as an MCP server" with no scope list, endpoint reference or spec behind it. The "MCP Server" app in Zendesk's marketplace is built by a third party (Swifteq), not Zendesk itself.</td>
+<td><span class="pill ok">Documented</span></td>
+<td class="nowrap"><a href="https://support.zendesk.com/hc/en-us/articles/11485591370650-Announcing-Zendesk-Bridge" target="_blank" rel="noopener nofollow">Source ↗</a></td>
+<td class="nowrap dim">Dec 19, 2026</td>
+<td class="note">Correction: our Sep 24 note pre-dates Zendesk Bridge, a first party product announced and rolled out Nov 10, 2026 that supersedes it. Bridge supports MCP connections and agent-to-agent (A2A) workflows, exposing "more than 400 Zendesk tools"; external agents "sign in to Zendesk with their own identity using standard OAuth 2.1" rather than human credentials, and Zendesk evaluates every request against that identity's existing permissions. For custom A2A agents, Zendesk documents a real machine readable agent card (/headless/registry/agents/supervisor/agent-card.json) naming two skills (analyze-and-recommend, evaluate-alerts) and requiring "OAuth 2.0 with read and write scopes." Available on Suite Team/Growth/Professional/Enterprise/Enterprise Plus and Support Team/Professional/Enterprise plans. Still gated behind an enrollment only Early Access Program: destructive actions, bulk exports and admin setting changes aren't available, but ticket creation and updates are documented as live write actions today. The third party "MCP Server" marketplace app (Swifteq) is unaffected and remains separate from this first party server.</td>
 </tr>
       </tbody>
     </table>
